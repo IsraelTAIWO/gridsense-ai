@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# VS Code / editor settings (local machine paths, not project config)
+.vscode/
+settings.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Streamlit local cache
+.streamlit/
+
+# Environment secrets, if ever added
+.env
