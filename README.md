@@ -85,7 +85,7 @@ The dashboard reads `data/gridsense_model_output_streamlit.csv`. Re-run the note
 
 ## Contributors
 
-- [Your name here]
+- [Bamidele Sulaiman Ogunsanya]
 - Add collaborators via GitHub: **Settings → Collaborators**
 
 ## License
